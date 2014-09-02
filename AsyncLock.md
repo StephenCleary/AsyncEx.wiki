@@ -66,3 +66,7 @@ You can call `LockAsync` with an already-cancelled `CancellationToken` to attemp
 ## Really Advanced Usage
 
 The `AsyncLock` constructor can take an [[async wait queue|Async wait queues]]; pass a custom wait queue to specify your own queueing logic. There are two examples of this in the source code (in the `AdvancedExamples` unit test project): a priority lock queue, and a recursive lock queue.
+
+## Platform Support
+
+The full API is supported on all platforms.
