@@ -59,9 +59,9 @@ public sealed class AsyncLock
 
 ## Advanced Usage
 
-You can call `LockAsync` with an already-cancelled `CancellationToken` to attempt to acquire the `AsyncLock` immediately without actually entering the wait queue.
-
 `AsyncLock` also supports synchronous locking with the `Lock` method.
+
+You can call `Lock` or `LockAsync` with an already-cancelled `CancellationToken` to attempt to acquire the `AsyncLock` immediately without actually entering the wait queue.
 
 ## Really Advanced Usage
 
