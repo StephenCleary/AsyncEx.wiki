@@ -39,3 +39,7 @@ public sealed class AsyncConditionVariable
   public Task WaitAsync(CancellationToken cancellationToken = new CancellationToken());
 }
 ```
+
+## Platform Support
+
+The full API is supported on all platforms.
