@@ -75,4 +75,8 @@ public static class AsyncCollectionExtensions
 
 ## Platform Support
 
-This type is available on all platforms, but may not work due to security restrictions. This is particularly a problem on Silverlight and Windows Phone platforms.
+This type is not supported on the following platforms:
+* Windows Phone Silverlight 8.0 / 7.5.
+* Silverlight 5 / 4.
+
+On these platforms, you can use [[AsyncProducerConsumerQueue]] instead.
