@@ -45,3 +45,7 @@ public sealed class AsyncCountdownEvent
 ## Design Notes
 
 `WaitAsync` does not have explicit `CancellationToken` support because there are no state changes when a wait is satisfied.
+
+## Platform Support
+
+The full API is supported on all platforms.
