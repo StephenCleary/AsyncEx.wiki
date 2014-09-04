@@ -49,3 +49,7 @@ public sealed class AsyncMonitor
 ## Advanced Usage
 
 You can call `EnterAsync` with an already-cancelled `CancellationToken` to attempt to enter the monitor immediately without actually entering the wait queue.
+
+## Platform Support
+
+The full API is supported on all platforms.
