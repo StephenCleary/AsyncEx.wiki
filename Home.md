@@ -46,7 +46,7 @@ You can use [[OrderByCompletion|TaskExtensions]] to order tasks by when they com
 
 [[TaskConstants]] provides static constant `Task<TResult>` values that are useful when taking advantage of the [[async fast path|http://blogs.msdn.com/b/lucian/archive/2011/04/15/async-ctp-refresh-design-changes.aspx]].
 
-You can respond to task progress updates by using one of the implementations of `IProgress`: [[PropertyProgress]], [[ObserverProgress]], [[ProducerProgress]], or [[DataflowProgress]].
+You can respond to task progress updates by using one of the implementations of `IProgress<T>`: [[PropertyProgress]], [[ProducerProgress]], or [[DataflowProgress]]. `ObserverProgress`, an `IProgress<T>` implementation that forwards updates to an `IObservable<T>`, is available [[as a gist|https://gist.github.com/StephenCleary/7330384]].
 
 ## Extension Methods
 
