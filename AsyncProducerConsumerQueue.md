@@ -15,7 +15,7 @@ public sealed class AsyncProducerConsumerQueue<T> : IDisposable
   public AsyncProducerConsumerQueue(int maxCount = int.MaxValue);
 
   // Marks the producer/consumer queue as complete for adding.
-  public async Task CompleteAddingAsync();
+  public void CompleteAdding();
 
   // Enqueues an item to the producer/consumer queue.
   // Returns <c>false</c> if the producer/consumer queue has completed adding.
